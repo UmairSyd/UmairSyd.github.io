@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b14;
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 85%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    border-bottom: 1px solid #202638;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #60a5fa;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.tag {
+    color: #60a5fa;
+    background: #14243b;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.gradient {
+    background: linear-gradient(90deg,#60a5fa,#a78bfa);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #94a3b8;
+    max-width: 580px;
+    margin: 22px 0;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 12px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #475569;
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #60a5fa;
+}
+
+.about {
+    color: #94a3b8;
+    max-width: 750px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.skill {
+    background: #151d2d;
+    border: 1px solid #29364c;
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: #cbd5e1;
+    transition: .3s;
+}
+
+.skill:hover {
+    border-color: #60a5fa;
+    color: #60a5fa;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111827;
+    border: 1px solid #263247;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+}
+
+.project-img {
+    height: 170px;
+    background: linear-gradient(135deg,#172554,#312e81);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card a {
+    color: #60a5fa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-box {
+    background: linear-gradient(135deg,#14213d,#24204a);
+    border: 1px solid #354568;
+    padding: 45px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.contact-box p {
+    color: #cbd5e1;
+    margin: 15px 0 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+    border-top: 1px solid #202638;
+    font-size: 13px;
+}
+
+@media(max-width:650px) {
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .contact-box {
+        padding: 28px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+    <div class="logo">MyPortfolio.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <span class="tag">✦ Welcome to my portfolio</span>
+
+    <h1>Hi, I'm <span class="gradient">Umair Syed.</span></h1>
+
+    <h2>I'm a Developer & Problem Solver.</h2>
+
+    <p>
+        I enjoy building creative digital experiences,
+        exploring new technologies and turning ideas
+        into real-world projects.
+    </p>
+
+    <div>
+        <a href="#projects" class="btn">Explore My Work ↗</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About <span>Me.</span></h2>
+
+    <p class="about">
+        I'm passionate about technology, programming and
+        innovation. I love learning new skills, solving
+        challenging problems and developing projects that
+        make a difference. This portfolio showcases my
+        journey, skills and work.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My <span>Skills.</span></h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">C++</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Featured <span>Projects.</span></h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <div class="project-img">🌐</div>
+            <div class="card-content">
+                <h3>Project One</h3>
+                <p>
+                    A web application built to solve
+                    a real-world problem using modern
+                    technologies.
+                </p>
+                <a href="https://github.com/">View on GitHub ↗</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="project-img">🤖</div>
+            <div class="card-content">
+                <h3>Project Two</h3>
+                <p>
+                    An intelligent application showcasing
+                    programming and problem-solving skills.
+                </p>
+                <a href="https://github.com/">View on GitHub ↗</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="project-img">📊</div>
+            <div class="card-content">
+                <h3>Project Three</h3>
+                <p>
+                    A data-driven project with useful
+                    insights and an interactive interface.
+                </p>
+                <a href="https://github.com/">View on GitHub ↗</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="contact-box">
+        <h2>Let's Work Together!</h2>
+        <p>
+            Have an interesting idea or opportunity?
+            Feel free to connect with me.
+        </p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Get In Touch ↗
+        </a>
+    </div>
+</section>
+
+</div>
+
+<footer>
+    © 2026 Umair Syed. Designed with passion.
+</footer>
+
+</body>
+</html>
