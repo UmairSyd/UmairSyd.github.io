@@ -4,377 +4,372 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio | Developer</title>
+<title>Umair Syed | Power Platform Developer</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+:root {
+    color-scheme: light;
+    --paper: #f3f5f0;
+    --ink: #17231e;
+    --muted: #62706a;
+    --line: #d7ded6;
+    --blue: #3158e8;
+    --lime: #d9ed69;
+    --coral: #ed745b;
+    --deep-green: #193b33;
+    --display: 'Space Grotesk', sans-serif;
+    --body: 'DM Sans', sans-serif;
 }
 
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-    background: #080b14;
-    color: #f8fafc;
-    font-family: 'Inter', sans-serif;
-    line-height: 1.7;
+    margin: 0;
+    background-color: var(--paper);
+    background-image: linear-gradient(rgba(23, 35, 30, .025) 1px, transparent 1px), linear-gradient(90deg, rgba(23, 35, 30, .025) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--ink);
+    font-family: var(--body);
+    line-height: 1.65;
 }
 
-.container {
-    width: 85%;
-    max-width: 1150px;
-    margin: auto;
-}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+.container { width: min(1120px, calc(100% - 56px)); margin: 0 auto; }
 
 nav {
+    min-height: 82px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 24px 0;
-    border-bottom: 1px solid #202638;
+    gap: 28px;
+    border-bottom: 1px solid var(--line);
 }
-
 .logo {
-    font-size: 23px;
-    font-weight: 800;
-    color: #60a5fa;
-}
-
-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 700;
     text-decoration: none;
-    color: #cbd5e1;
-    margin-left: 25px;
-    font-size: 14px;
 }
-
-nav a:hover {
-    color: #60a5fa;
-}
-
-.hero {
-    min-height: 540px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-}
-
-.tag {
-    color: #60a5fa;
-    background: #14243b;
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 13px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-size: clamp(42px, 7vw, 75px);
-    line-height: 1.15;
-    font-weight: 800;
-}
-
-.gradient {
-    background: linear-gradient(90deg,#60a5fa,#a78bfa);
-    -webkit-background-clip: text;
-    color: transparent;
-}
-
-.hero p {
-    color: #94a3b8;
-    max-width: 580px;
-    margin: 22px 0;
-    font-size: 16px;
-}
-
-.btn {
-    display: inline-block;
-    background: #3b82f6;
-    color: white;
-    padding: 12px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: 600;
-    margin-right: 12px;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: #2563eb;
-    transform: translateY(-3px);
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid #475569;
-}
-
-section {
-    padding: 75px 0;
-}
-
-.section-title {
-    font-size: 32px;
-    margin-bottom: 35px;
-}
-
-.section-title span {
-    color: #60a5fa;
-}
-
-.about {
-    color: #94a3b8;
-    max-width: 750px;
-}
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-}
-
-.skill {
-    background: #151d2d;
-    border: 1px solid #29364c;
-    padding: 12px 22px;
-    border-radius: 8px;
-    color: #cbd5e1;
-    transition: .3s;
-}
-
-.skill:hover {
-    border-color: #60a5fa;
-    color: #60a5fa;
-}
-
-.projects {
+.logo-mark {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
-    gap: 25px;
+    width: 36px;
+    aspect-ratio: 1;
+    place-items: center;
+    background: var(--lime);
+    border-radius: 50%;
+    font-size: 13px;
 }
-
-.card {
-    background: #111827;
-    border: 1px solid #263247;
-    border-radius: 14px;
-    overflow: hidden;
-    transition: .3s;
+.nav-links { display: flex; align-items: center; gap: 30px; }
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color .2s ease;
 }
+.nav-links a:hover { color: var(--blue); }
+.nav-links .nav-connect { color: var(--ink); }
 
-.card:hover {
-    transform: translateY(-7px);
-    border-color: #60a5fa;
+.hero { padding: 92px 0 82px; }
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
 }
-
-.project-img {
-    height: 170px;
-    background: linear-gradient(135deg,#172554,#312e81);
-    display: flex;
+.eyebrow::before { width: 9px; height: 9px; background: var(--coral); content: ''; }
+.hero h1 {
+    max-width: 900px;
+    margin: 0;
+    font-family: var(--display);
+    font-size: 80px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.03;
+}
+.hero h1 span { color: var(--blue); }
+.hero-subtitle {
+    max-width: 690px;
+    margin: 22px 0 0;
+    font-family: var(--display);
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+.hero-copy { max-width: 620px; margin: 16px 0 26px; color: var(--muted); font-size: 16px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+    display: inline-flex;
+    min-height: 48px;
     align-items: center;
     justify-content: center;
-    font-size: 42px;
-}
-
-.card-content {
-    padding: 25px;
-}
-
-.card h3 {
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: #94a3b8;
+    gap: 10px;
+    padding: 0 20px;
+    background: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 5px;
+    color: white;
     font-size: 14px;
-    margin-bottom: 18px;
-}
-
-.card a {
-    color: #60a5fa;
+    font-weight: 700;
     text-decoration: none;
-    font-size: 14px;
+    transition: transform .2s ease, background .2s ease;
 }
+.btn:hover { background: #2447ca; transform: translateY(-2px); }
+.btn-secondary { background: transparent; border-color: #aab5ad; color: var(--ink); }
+.btn-secondary:hover { background: white; color: var(--ink); }
+.hero-tools { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 34px; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .5px; }
+.hero-tools span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-tools span::before { width: 5px; height: 5px; background: var(--coral); border-radius: 50%; content: ''; }
 
-.contact-box {
-    background: linear-gradient(135deg,#14213d,#24204a);
-    border: 1px solid #354568;
-    padding: 45px;
-    border-radius: 16px;
-    text-align: center;
-}
+section { padding: 74px 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 30px; }
+.section-kicker { margin: 0 0 8px; color: var(--blue); font-size: 11px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; }
+.section-title { margin: 0; font-family: var(--display); font-size: 38px; font-weight: 600; line-height: 1.15; }
+.section-intro { max-width: 430px; margin: 0; color: var(--muted); font-size: 14px; }
+.about-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.about-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; align-items: start; }
+.about-section .section-title { max-width: 360px; }
+.about { max-width: 650px; margin: 4px 0 0; color: var(--muted); font-size: 17px; }
 
-.contact-box p {
-    color: #cbd5e1;
-    margin: 15px 0 25px;
-}
-
-footer {
-    text-align: center;
-    padding: 30px;
-    color: #64748b;
-    border-top: 1px solid #202638;
+.skills { display: flex; flex-wrap: wrap; gap: 10px; }
+.skill {
+    padding: 9px 14px;
+    background: rgba(255,255,255,.62);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: #35433d;
     font-size: 13px;
+    font-weight: 600;
+    transition: border-color .2s ease, transform .2s ease;
 }
+.skill:hover { border-color: var(--blue); transform: translateY(-2px); }
 
-@media(max-width:650px) {
-    .container {
-        width: 90%;
-    }
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(23, 35, 30, .09); }
+.project-img { overflow: hidden; background: #e2e8e4; border-bottom: 1px solid var(--line); }
+.project-img img { display: block; width: 100%; height: 240px; object-fit: contain; }
+.card-content { padding: 23px 25px 25px; }
+.card-content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.project-type { margin: 0 0 8px; color: var(--blue); font-size: 11px; font-weight: 700; letter-spacing: .9px; text-transform: uppercase; }
+.card h3 { margin: 0 0 9px; font-family: var(--display); font-size: 22px; line-height: 1.25; }
+.card p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+.card a { color: var(--blue); font-size: 13px; font-weight: 700; text-decoration: none; }
+.card a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.card-content > a { margin-top: auto; }
 
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
+.contact-band { margin-top: 42px; padding: 46px 0; background: var(--deep-green); color: #f5f7f2; }
+.contact-layout { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
+.contact-band h2 { margin: 0; font-family: var(--display); font-size: 32px; font-weight: 600; }
+.contact-band p { margin: 7px 0 0; color: #c1d0c8; font-size: 14px; }
+.contact-band p a { color: inherit; text-underline-offset: 3px; }
+.contact-band .btn { flex: 0 0 auto; background: var(--lime); border-color: var(--lime); color: var(--ink); }
+.contact-band .btn:hover { background: #e4f58a; }
+footer { padding: 22px 0; color: var(--muted); font-size: 12px; }
+.footer-layout { display: flex; justify-content: space-between; gap: 20px; }
 
-    nav a {
-        margin: 0 8px;
-        font-size: 12px;
-    }
-
-    .hero {
-        min-height: 480px;
-    }
-
-    .contact-box {
-        padding: 28px 18px;
-    }
+@media (max-width: 760px) {
+    .container { width: min(100% - 40px, 600px); }
+    nav { min-height: 74px; gap: 16px; }
+    .nav-links { gap: 16px; }
+    .nav-links a { font-size: 12px; }
+    .nav-links .nav-connect { display: none; }
+    .hero { padding: 76px 0 62px; }
+    .hero h1 { font-size: 58px; }
+    .hero-subtitle { font-size: 23px; }
+    section { padding: 60px 0; }
+    .about-layout { grid-template-columns: 1fr; gap: 18px; }
+    .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .project-img img { height: 220px; }
+}
+@media (max-width: 480px) {
+    .container { width: calc(100% - 32px); }
+    nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; }
+    .nav-links { width: 100%; justify-content: space-between; gap: 8px; }
+    .nav-links a { font-size: 12px; }
+    .hero { padding: 62px 0 50px; }
+    .hero h1 { font-size: 44px; }
+    .hero-subtitle { font-size: 21px; }
+    .hero-copy { font-size: 15px; }
+    .hero-tools { gap: 9px 15px; }
+    .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+    .section-title { font-size: 32px; }
+    .projects { grid-template-columns: 1fr; }
+    .project-img img { height: 240px; }
+    .contact-layout { align-items: flex-start; flex-direction: column; }
+    .contact-band h2 { font-size: 28px; }
+    .footer-layout { flex-direction: column; gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header class="container">
 
 <nav>
-    <div class="logo">MyPortfolio.</div>
-    <div>
+    <a class="logo" href="#top" aria-label="Umair Syed, home"><span class="logo-mark">US</span> Umair Syed</a>
+    <div class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <a class="nav-connect" href="https://github.com/UmairSyd" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </div>
 </nav>
+</header>
 
-<!-- HERO -->
-<div class="hero">
-    <span class="tag">✦ Welcome to my portfolio</span>
+<main>
+<div class="container">
+<section class="hero" id="top" aria-labelledby="hero-title">
+    <p class="eyebrow">Power Platform Developer</p>
 
-    <h1>Hi, I'm <span class="gradient">Umair Syed.</span></h1>
+    <h1 id="hero-title">Umair <span>Syed.</span></h1>
 
-    <h2>I'm a Developer & Problem Solver.</h2>
+    <h2 class="hero-subtitle">I build business tools that make work flow.</h2>
 
-    <p>
-        I specialize in Microsoft Power Platform development, building innovative business solutions using 
-        Power Apps, Power Automate, Power BI and SharePoint. 
-        I enjoy automating workflows, transforming data into meaningful insights,
-        and creating efficient solutions that simplify business processes.
+    <p class="hero-copy">
+        I create connected solutions with Microsoft Power Platform, turning manual processes into clear workflows and useful insights.
     </p>
 
-    <div>
-        <a href="#projects" class="btn">Explore My Work ↗</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    <div class="hero-actions">
+        <a href="#projects" class="btn">Explore my work <span aria-hidden="true">↘</span></a>
+        <a href="#contact" class="btn btn-secondary">Let's connect</a>
     </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-    <h2 class="section-title">About <span>Me.</span></h2>
-
-    <p class="about">
-        I'm passionate about technology, programming and
-        innovation. I love learning new skills, solving
-        challenging problems and developing projects that
-        make a difference. This portfolio showcases my
-        journey, skills and work.
-    </p>
+    <div class="hero-tools" aria-label="Core technologies">
+        <span>Power Apps</span>
+        <span>Power Automate</span>
+        <span>Power BI</span>
+        <span>SharePoint</span>
+    </div>
 </section>
 
-<!-- SKILLS -->
+<section id="about" class="about-section">
+    <div class="about-layout">
+        <div>
+            <p class="section-kicker">A little about me</p>
+            <h2 class="section-title">Curious by nature. Practical by design.</h2>
+        </div>
+
+        <p class="about">
+            I'm passionate about technology, programming and innovation. I love learning new skills, solving challenging problems and developing projects that make a difference. My focus is on simplifying business processes with thoughtful, useful solutions.
+        </p>
+    </div>
+</section>
+
 <section id="skills">
-    <h2 class="section-title">My <span>Skills.</span></h2>
+    <div class="section-heading">
+        <div>
+            <p class="section-kicker">Tools I work with</p>
+            <h2 class="section-title">Skills &amp; platforms</h2>
+        </div>
+        <p class="section-intro">From app experiences to automation and reporting, across the Microsoft business stack.</p>
+    </div>
 
     <div class="skills">
-        <div class="skill">PowerApps</div>
+        <div class="skill">Power Apps</div>
         <div class="skill">Power Automate</div>
-        <div class="skill">Sharepoint</div>
-        <div class="skill">PowerBI</div>
+        <div class="skill">SharePoint</div>
+        <div class="skill">Power BI</div>
         <div class="skill">Dataverse</div>
         <div class="skill">Copilot Studio</div>
-        <div class="skill">SQL/</div>
+        <div class="skill">ALM, governance &amp; administration</div>
+        <div class="skill">CI/CD &amp; Azure DevOps</div>
+        <div class="skill">SQL</div>
         <div class="skill">Git & GitHub</div>
     </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
-    <h2 class="section-title">Featured <span>Projects.</span></h2>
+    <div class="section-heading">
+        <div>
+            <p class="section-kicker">Selected work</p>
+            <h2 class="section-title">Projects</h2>
+        </div>
+        <p class="section-intro">Power Platform solutions and data analysis, built around practical business questions.</p>
+    </div>
 
     <div class="projects">
-
-        <div class="card">
-            <div class="project-img">🌐</div>
-            <div class="card-content">
-                <h3>Project One</h3>
-                <p>
-                    A web application built to solve
-                    a real-world problem using modern
-                    technologies.
-                </p>
-                <a href="https://github.com/">View on GitHub ↗</a>
+        <article class="card">
+            <div class="project-img">
+                <img src="Complaint%20Management%20System/Complaint%20Dashboard%20Screen.png" alt="Complaint management dashboard showing case metrics, filters, charts, and recent complaints" loading="lazy">
             </div>
-        </div>
-
-        <div class="card">
-            <div class="project-img">🤖</div>
             <div class="card-content">
-                <h3>Project Two</h3>
-                <p>
-                    An intelligent application showcasing
-                    programming and problem-solving skills.
-                </p>
-                <a href="https://github.com/">View on GitHub ↗</a>
+                <p class="project-type">Power Platform · Operations</p>
+                <h3>Complaint Management System</h3>
+                <p>Track complaint volume, escalations, overdue cases, and resolution trends in one operational dashboard.</p>
+                <a href="https://github.com/UmairSyd/UmairSyd.github.io/tree/main/Complaint%20Management%20System" target="_blank" rel="noopener noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
+        </article>
 
-        <div class="card">
-            <div class="project-img">📊</div>
+        <article class="card">
+            <div class="project-img">
+                <img src="https://raw.githubusercontent.com/UmairSyd/UmairSyd.github.io/main/FDIC%20Analysis/Screenshot%202026-11-20%20150119.png" alt="Power BI report with failed bank counts by month, year, state, and acquiring institution" loading="lazy">
+            </div>
             <div class="card-content">
-                <h3>Project Three</h3>
-                <p>
-                    A data-driven project with useful
-                    insights and an interactive interface.
-                </p>
-                <a href="https://github.com/">View on GitHub ↗</a>
+                <p class="project-type">Power BI · Data analysis</p>
+                <h3>FDIC Failed Banks Analysis</h3>
+                <p>Explore failed-bank trends over time, compare state and city distributions, and review closing dates and acquiring institutions.</p>
+                <a href="https://github.com/UmairSyd/UmairSyd.github.io/tree/main/FDIC%20Analysis" target="_blank" rel="noopener noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
+        </article>
 
+        <article class="card">
+            <div class="project-img">
+                <img src="https://raw.githubusercontent.com/UmairSyd/UmairSyd.github.io/main/Smarter%20Delivery%20Intelligence%20System/Screenshot%202026-11-10%20114531.png" alt="Smart Delivery Power Apps screen listing customer orders, delivery addresses, and dates" loading="lazy">
+            </div>
+            <div class="card-content">
+                <p class="project-type">Power Platform · AI Builder</p>
+                <h3>Smart Delivery Intelligence System</h3>
+                <p>Extract order details from delivery screenshots, validate the results with AI Builder and Power Automate, then store verified records in SharePoint.</p>
+                <a href="https://github.com/UmairSyd/UmairSyd.github.io/tree/main/Smarter%20Delivery%20Intelligence%20System" target="_blank" rel="noopener noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
     </div>
 </section>
-
-<!-- CONTACT -->
-<section id="contact">
-    <div class="contact-box">
-        <h2>Let's Work Together!</h2>
-        <p>
-            Have an interesting idea or opportunity?
-            Feel free to connect with me.
-        </p>
-
-        <a href="mailto:your-email@example.com" class="btn">
-            Get In Touch ↗
-        </a>
-    </div>
-</section>
-
 </div>
 
-<footer>
-    © 2026 Umair Syed. Designed with passion.
+<section id="contact" class="contact-band">
+    <div class="container contact-layout">
+        <div>
+            <h2>Have a good problem to solve?</h2>
+            <p>I'm always glad to connect and talk through ideas. <a href="mailto:usanew5056@protonmail.com"></a></p>
+        </div>
+        <a href="mailto:usanew5056@protonmail.com" class="btn">Email me <span aria-hidden="true">↗</span></a>
+    </div>
+</section>
+</main>
+
+<footer class="container">
+    <div class="footer-layout">
+        <span>© 2026 Umair Syed</span>
+        <span>Building practical solutions with the Power Platform.</span>
+    </div>
 </footer>
 
 </body>
